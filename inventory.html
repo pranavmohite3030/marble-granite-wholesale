@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Slab Inventory | Continental Stone &amp; Slab Co.</title>
+<meta name="description" content="Browse live wholesale slab inventory — granite, marble, and quartzite. Filter by stone type, color, thickness, and finish. Trade pricing on every slab." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">CS</span>
+      <span class="brand-text">
+        <span class="brand-name">Continental Stone</span>
+        <span class="brand-sub">&amp; Slab Co.</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="inventory.html" aria-current="page">Slab Inventory</a></li>
+        <li><a href="services.html">Fabrication</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Trade Quote</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-cta">
+      <div class="header-phone">
+        <span>Trade Desk — Mon&ndash;Fri 6a&ndash;6p</span>
+        <strong>(704) 555-8420</strong>
+      </div>
+      <a href="contact.html" class="btn btn-primary">Request Quote</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bars"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero hero-page" style="background-image:url('https://images.unsplash.com/photo-1587582423116-ec07293f0395?q=80&w=1800&auto=format&fit=crop');">
+    <div class="container hero-inner">
+      <div class="hero-breadcrumb"><a href="index.html">Home</a> / Slab Inventory</div>
+      <h1>Live Slab Inventory</h1>
+      <p class="hero-lede">42,000+ slabs racked across 60 acres of covered and outdoor storage. Filter by stone type, color, thickness, and finish to find what's on the yard right now — or call the trade desk for full-container availability.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="filter-bar">
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label for="filter-stone">Stone Type</label>
+            <select id="filter-stone">
+              <option value="all">All Types</option>
+              <option value="granite">Granite</option>
+              <option value="marble">Marble</option>
+              <option value="quartzite">Quartzite</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filter-color">Color</label>
+            <select id="filter-color">
+              <option value="all">All Colors</option>
+              <option value="black">Black</option>
+              <option value="white">White</option>
+              <option value="grey">Grey</option>
+              <option value="gold">Gold / Beige</option>
+              <option value="blue">Blue</option>
+              <option value="green">Green</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filter-thickness">Thickness</label>
+            <select id="filter-thickness">
+              <option value="all">All Thicknesses</option>
+              <option value="2cm">2cm</option>
+              <option value="3cm">3cm</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filter-finish">Finish</label>
+            <select id="filter-finish">
+              <option value="all">All Finishes</option>
+              <option value="polished">Polished</option>
+              <option value="honed">Honed</option>
+              <option value="leathered">Leathered</option>
+            </select>
+          </div>
+          <div class="filter-field filter-submit">
+            <label for="filter-search">Search Name</label>
+            <input type="text" id="filter-search" placeholder="e.g. Calacatta">
+          </div>
+        </div>
+        <div style="margin-top:16px; display:flex; justify-content:flex-end;">
+          <button class="btn btn-dark" id="filter-reset" type="button">Reset Filters</button>
+        </div>
+      </div>
+
+      <div class="filter-results">
+        <span id="result-count"><strong>14</strong> slabs matching your filters</span>
+        <span>Prices shown are trade/wholesale, per sq ft, crated</span>
+      </div>
+
+      <div class="grid grid-4" id="slab-grid">
+
+        <div class="card slab-card" data-stone="marble" data-color="white" data-thickness="3cm" data-finish="polished" data-name="Calacatta Gold">
+          <div class="card-media">
+            <span class="slab-tag amber">In Stock</span>
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop" alt="Calacatta Gold marble slab with gold veining" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Calacatta Gold</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Marble</span><span class="spec-chip">3cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Dramatic gold-and-grey veining on a bright white ground. Book-matched pairs available.</p>
+            <div class="slab-price"><span class="price">$68<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="granite" data-color="black" data-thickness="2cm" data-finish="polished" data-name="Absolute Black">
+          <div class="card-media">
+            <span class="slab-tag amber">In Stock</span>
+            <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=800&auto=format&fit=crop" alt="Absolute Black granite slab" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Absolute Black</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Granite</span><span class="spec-chip">2cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Consistent jet-black granite, our highest-volume commercial seller. Mirror polish standard.</p>
+            <div class="slab-price"><span class="price">$41<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="granite" data-color="white" data-thickness="3cm" data-finish="leathered" data-name="White Ice Granite">
+          <div class="card-media">
+            <span class="slab-tag">Container Sale</span>
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=800&auto=format&fit=crop" alt="White Ice granite slab close up" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>White Ice Granite</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Granite</span><span class="spec-chip">3cm</span><span class="spec-chip">Leathered</span>
+            </div>
+            <p>Subtle grey-white movement with a leathered finish for a soft, low-glare surface.</p>
+            <div class="slab-price"><span class="price">$36<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="marble" data-color="white" data-thickness="3cm" data-finish="honed" data-name="Statuario Venato">
+          <div class="card-media">
+            <span class="slab-tag amber">In Stock</span>
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop" alt="Statuario Venato marble slab with grey veining" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Statuario Venato</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Marble</span><span class="spec-chip">3cm</span><span class="spec-chip">Honed</span>
+            </div>
+            <p>Bold linear veining, honed for a matte architectural look on walls and floors.</p>
+            <div class="slab-price"><span class="price">$74<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="granite" data-color="blue" data-thickness="3cm" data-finish="polished" data-name="Blue Pearl Granite">
+          <div class="card-media">
+            <span class="slab-tag">Limited</span>
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=800&auto=format&fit=crop" alt="Blue Pearl granite slab with blue crystal shimmer" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Blue Pearl</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Granite</span><span class="spec-chip">3cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Norwegian larvikite with a signature blue crystal shimmer under polish.</p>
+            <div class="slab-price"><span class="price">$58<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="granite" data-color="black" data-thickness="3cm" data-finish="polished" data-name="Black Galaxy Granite">
+          <div class="card-media">
+            <span class="slab-tag amber">In Stock</span>
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=800&auto=format&fit=crop" alt="Black Galaxy granite slab with gold flecks" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Black Galaxy</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Granite</span><span class="spec-chip">3cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Deep black field flecked with copper-gold minerals. A perennial commercial favorite.</p>
+            <div class="slab-price"><span class="price">$49<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="marble" data-color="white" data-thickness="2cm" data-finish="polished" data-name="Carrara White Marble">
+          <div class="card-media">
+            <span class="slab-tag amber">In Stock</span>
+            <img src="https://images.unsplash.com/photo-1524230572899-a752b3835840?q=80&w=800&auto=format&fit=crop" alt="Carrara White marble slab texture" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Carrara White</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Marble</span><span class="spec-chip">2cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Classic Italian white marble with soft grey feathering. Our best-selling marble by volume.</p>
+            <div class="slab-price"><span class="price">$52<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="granite" data-color="green" data-thickness="3cm" data-finish="polished" data-name="Emerald Pearl Granite">
+          <div class="card-media">
+            <span class="slab-tag">Limited</span>
+            <img src="https://images.unsplash.com/photo-1615529328331-f8917597711f?q=80&w=800&auto=format&fit=crop" alt="Emerald Pearl granite slab with green shimmer" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Emerald Pearl</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Granite</span><span class="spec-chip">3cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Dark green-black granite with iridescent crystal structure. Premium commercial lobby stone.</p>
+            <div class="slab-price"><span class="price">$63<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="quartzite" data-color="gold" data-thickness="3cm" data-finish="polished" data-name="Taj Mahal Quartzite">
+          <div class="card-media">
+            <span class="slab-tag amber">In Stock</span>
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop" alt="Taj Mahal quartzite slab with warm cream tones" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Taj Mahal</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Quartzite</span><span class="spec-chip">3cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Warm cream quartzite with soft linen veining. Harder-wearing alternative to marble.</p>
+            <div class="slab-price"><span class="price">$71<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="quartzite" data-color="grey" data-thickness="3cm" data-finish="honed" data-name="Patagonia Quartzite">
+          <div class="card-media">
+            <span class="slab-tag">Limited</span>
+            <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=800&auto=format&fit=crop" alt="Patagonia quartzite slab with bold movement" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Patagonia</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Quartzite</span><span class="spec-chip">3cm</span><span class="spec-chip">Honed</span>
+            </div>
+            <p>Bold amber-and-charcoal movement. Statement stone for feature walls and islands.</p>
+            <div class="slab-price"><span class="price">$89<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="quartzite" data-color="white" data-thickness="2cm" data-finish="polished" data-name="Super White Quartzite">
+          <div class="card-media">
+            <span class="slab-tag amber">In Stock</span>
+            <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=800&auto=format&fit=crop" alt="Super White quartzite slab" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Super White</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Quartzite</span><span class="spec-chip">2cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Marble-look quartzite with far higher stain and etch resistance for busy kitchens.</p>
+            <div class="slab-price"><span class="price">$66<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="quartzite" data-color="grey" data-thickness="3cm" data-finish="polished" data-name="Sea Pearl Quartzite">
+          <div class="card-media">
+            <span class="slab-tag">Container Sale</span>
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?q=80&w=800&auto=format&fit=crop" alt="Sea Pearl quartzite slab with grey and blue tones" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Sea Pearl</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Quartzite</span><span class="spec-chip">3cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Grey-blue base with silvery fossil texture. Popular for waterfall islands.</p>
+            <div class="slab-price"><span class="price">$79<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="granite" data-color="white" data-thickness="2cm" data-finish="polished" data-name="Colonial White Granite">
+          <div class="card-media">
+            <span class="slab-tag amber">In Stock</span>
+            <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?q=80&w=800&auto=format&fit=crop" alt="Colonial White granite slab" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Colonial White</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Granite</span><span class="spec-chip">2cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Light, consistent granite with fine grey speckling. High-volume production favorite.</p>
+            <div class="slab-price"><span class="price">$38<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+        <div class="card slab-card" data-stone="marble" data-color="black" data-thickness="2cm" data-finish="polished" data-name="Nero Marquina Marble">
+          <div class="card-media">
+            <span class="slab-tag">Limited</span>
+            <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?q=80&w=800&auto=format&fit=crop" alt="Nero Marquina black marble slab with white veining" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Nero Marquina</h3>
+            <div class="slab-specs">
+              <span class="spec-chip">Marble</span><span class="spec-chip">2cm</span><span class="spec-chip">Polished</span>
+            </div>
+            <p>Deep black Spanish marble with crisp white veining. Striking for vanities and accent walls.</p>
+            <div class="slab-price"><span class="price">$61<small> / sq ft</small></span><a href="contact.html" class="btn btn-dark" style="padding:9px 16px;font-size:0.72rem;">Quote</a></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="no-results" id="no-results">
+        <h3>No slabs match those filters</h3>
+        <p>Try widening your search, or call the trade desk — we often have unlisted container inventory arriving weekly.</p>
+        <a href="contact.html" class="btn btn-primary">Ask About Unlisted Inventory</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container cta-inner">
+      <div>
+        <h2>Need A Full Container Or Custom Cut List?</h2>
+        <p>We quote full-container orders and pre-fabricated cut lists directly from our sourcing partners.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-primary">Request Bulk Quote</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">CS</span>
+          <span class="brand-text">
+            <span class="brand-name">Continental Stone</span>
+            <span class="brand-sub">&amp; Slab Co.</span>
+          </span>
+        </a>
+        <p>Wholesale marble, granite &amp; quartzite slabs and custom CNC fabrication for the trade. Serving builders and fabricators since 1994.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="inventory.html">Slab Inventory</a></li>
+          <li><a href="services.html">Fabrication</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Trade Quote</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Capabilities</h4>
+        <ul>
+          <li><a href="services.html">CNC Cutting &amp; Edging</a></li>
+          <li><a href="services.html">Templating &amp; Install</a></li>
+          <li><a href="inventory.html">Bulk Slab Orders</a></li>
+          <li><a href="about.html">Freight &amp; Delivery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Trade Desk</h4>
+        <ul>
+          <li>4200 Quarry Industrial Pkwy<br>Statesville, NC 28677</li>
+          <li><a href="tel:17045558420">(704) 555-8420</a></li>
+          <li><a href="mailto:trade@continentalstoneslab.com">trade@continentalstoneslab.com</a></li>
+          <li>Mon&ndash;Fri, 6:00a&ndash;6:00p ET</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Continental Stone &amp; Slab Co. All rights reserved.</span>
+      <span>Fictional company &middot; Portfolio demonstration site</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
